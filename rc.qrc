@@ -1,0 +1,35 @@
+<RCC>
+    <qresource prefix="/">
+        <file>rc/deselect.png</file>
+        <file>rc/folder.png</file>
+        <file>rc/launch.png</file>
+        <file>rc/save.png</file>
+        <file>rc/select_all.png</file>
+        <file>rc/icon.png</file>
+        <file>rc/MaterialDark.qss</file>
+        <file>rc/vs15/branch-closed.png</file>
+        <file>rc/vs15/branch-open.png</file>
+        <file>rc/vs15/checkbox-check.png</file>
+        <file>rc/vs15/checkbox-check-disabled.png</file>
+        <file>rc/vs15/combobox-down.png</file>
+        <file>rc/vs15/scrollbar-down.png</file>
+        <file>rc/vs15/scrollbar-down-disabled.png</file>
+        <file>rc/vs15/scrollbar-down-hover.png</file>
+        <file>rc/vs15/scrollbar-left.png</file>
+        <file>rc/vs15/scrollbar-left-disabled.png</file>
+        <file>rc/vs15/scrollbar-left-hover.png</file>
+        <file>rc/vs15/scrollbar-right.png</file>
+        <file>rc/vs15/scrollbar-right-disabled.png</file>
+        <file>rc/vs15/scrollbar-right-hover.png</file>
+        <file>rc/vs15/scrollbar-up.png</file>
+        <file>rc/vs15/scrollbar-up-disabled.png</file>
+        <file>rc/vs15/scrollbar-up-hover.png</file>
+        <file>rc/vs15/sort-asc.png</file>
+        <file>rc/vs15/sort-desc.png</file>
+        <file>rc/vs15/spinner-down.png</file>
+        <file>rc/vs15/spinner-up.png</file>
+        <file>rc/vs15/sub-menu-arrow.png</file>
+        <file>rc/vs15/sub-menu-arrow-hover.png</file>
+        <file>rc/help.png</file>
+    </qresource>
+</RCC>
