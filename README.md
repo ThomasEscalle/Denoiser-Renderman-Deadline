@@ -1,6 +1,8 @@
 # Deadline RenderMan Denoiser
 
-A Qt desktop tool that submits RenderMan `denoise_batch` denoising jobs to **Deadline** — one job per AOV group, processing the full frame sequence in a single task.
+A Qt desktop tool that submits RenderMan `denoise_batch` denoising jobs to **Deadline** - one job per AOV group, processing the full frame sequence in a single task.
+
+[![Screenshot](./doc/denoise.png)](./doc/denoise.png)
 
 ---
 
@@ -35,19 +37,19 @@ The compiled binary ends up in `build/<kit>/release/`.
 
 ## Usage
 
-1. **Input file** — pick the first EXR of your sequence (e.g. `beauty.0001.exr`).  
+1. **Input file** - pick the first EXR of your sequence (e.g. `beauty.0001.exr`).  
    Drag & drop is supported. The filename must contain a 4+ digit frame number.
 
-2. **Output folder** — absolute or relative to the source folder. Default: `../denoised`.
+2. **Output folder** - absolute or relative to the source folder. Default: `../denoised`.
 
-3. **Frames** — *All Frames* auto-detects the sequence range; *Frame Range* lets you type a custom range (`1-10`, `1,5,10`…).
+3. **Frames** - *All Frames* auto-detects the sequence range; *Frame Range* lets you type a custom range (`1-10`, `1,5,10`…).
 
-4. **Select AOVs** — opens a channel picker populated from the EXR file.  
+4. **Select AOVs** - opens a channel picker populated from the EXR file.  
    Common passes (beauty, diffuse, specular, LGT*, normal…) are pre-selected.
 
-5. **Deadline settings** — fill in job name, pool, priority, etc.
+5. **Deadline settings** - fill in job name, pool, priority, etc.
 
-6. **Denoise** — validates inputs, writes a `_SETTINGS.json` config file, and submits one Deadline job per AOV group via `deadlinecommand.exe`.
+6. **Denoise** - validates inputs, writes a `_SETTINGS.json` config file, and submits one Deadline job per AOV group via `deadlinecommand.exe`.
 
 ### AOV → Job mapping
 
